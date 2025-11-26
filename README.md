@@ -1,3 +1,28 @@
+# 👋 Hi, I'm Mail Crypto
+Founder | Builder | Automation & Trading Systems | Web3 Developer
+
+🚀 I build fast prototypes, bots, dashboards, and trading tools.
+💡 Currently building: Smart automation tools for prediction markets & on-chain data.
+
+## 🔧 Tech Stack
+- Python, FastAPI, Node.js
+- Web3, CLOB API, REST API Development
+- Data dashboards, automation scripts, trading algorithms
+- Git, Docker (beginner), VS Code
+
+## 📌 Current Projects
+- **Polymarket REST Bot** – pure Python CLOB trading bot  
+- **Prediction Market Dashboard** – lightweight analytics  
+- **Micro-automation tools** – experimental
+
+## 🎯 What I'm Looking For
+- API access for development  
+- Collaborations  
+- Feedback on early-stage prototypes  
+
+## 📫 Connect with me
+Discord: **mailcrypto**  
+Twitter: *(add if you have)*  
 ## Hi there 👋
 
 <!--
